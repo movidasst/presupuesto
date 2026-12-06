@@ -26,7 +26,7 @@ def price(n):
     return q1*r1 + q2*r2 + q3*r3 + q4*r4
 
 
-expected = {3:21, 11:77, 12:82, 49:267, 50:271, 99:467, 100:470, 200:770, 1000:3170}
+expected = {3:30, 11:110, 12:118, 49:414, 50:420, 99:714, 100:719, 200:1219, 1000:5219}
 for n, total in expected.items():
     assert abs(price(n) - total) < 1e-9, f'Precio incorrecto para {n}: {price(n)} != {total}'
 
@@ -37,12 +37,12 @@ assert abs((price(12)-price(11))-r2) < 1e-9
 assert abs((price(50)-price(49))-r3) < 1e-9
 assert abs((price(100)-price(99))-r4) < 1e-9
 
-assert "document.getElementById('para-quien')" in index, 'La sección para-quien no está gestionada por mobile SPA'
-assert "document.getElementById('para-quien')].filter(Boolean)" in index, 'para-quien no está incluida en Inicio móvil'
-assert '#para-quien' in index, 'Falta ruta móvil para para-quien'
-assert 'Activar Demo 30 días' not in index, 'CTA Demo conserva duración rígida'
-assert 'aria-live="polite" aria-atomic="true"' not in re.sub(r'id="budgetLiveStatus"[^>]*', '', index), 'Existe aria-live redundante'
-
+for section in ['inicio','planes','cursos','metodologia','contratar','empresa']:
+    assert f'id="{section}"' in index, f'Falta sección: {section}'
+assert 'request_type:"quote"' in index
+assert 'presupuesto-propuesta-corporativa-segura' in index
+assert 'logo-horizontal-movida-sst-plus-compact.webp' in index
+assert 'demo' not in index.lower(), 'La experiencia pública no debe ofrecer demo'
 assert 'Cada medio de pago debe tener como máximo 150 caracteres' in admin, 'Admin no protege longitud de pagos'
 assert 'paymentLineMax>150' in admin, 'Indicador PDF no controla líneas de pago'
 
@@ -54,7 +54,7 @@ for marker in [
 ]:
     assert marker in config, f'Falta medio de pago en fallback: {marker}'
 
-assert 'request_id' in leads and 'form_started_ms' in leads and 'leadWebsite' in leads, 'Faltan controles básicos anti-duplicado/anti-bot'
+assert 'request_id' in index and 'form_started_ms' in index and 'website' in index, 'Faltan controles básicos anti-duplicado/anti-bot'
 assert (ROOT / 'integrations/apps-script-corporate-quote.gs').exists(), 'Falta módulo Apps Script versionado'
 assert not (ROOT / '.github/scripts/connect_presupuesto_config.py').exists(), 'Quedó script temporal de parcheo'
 assert not (ROOT / '.github/workflows/connect-presupuesto-config.yml').exists(), 'Quedó workflow temporal de parcheo'

@@ -10,18 +10,18 @@ window.__PRESUPUESTO_INITIAL_HASH__ = window.__PRESUPUESTO_INITIAL_HASH__ || win
       tier1_max: 11,
       tier2_max: 49,
       tier3_max: 99,
-      rate1: 7,
-      rate2: 5,
-      rate3: 4,
-      rate4: 3,
-      tier1_name: 'Cohorte Base',
-      tier2_name: 'Cohorte Corporativa',
-      tier3_name: 'Cohorte Escala',
-      tier4_name: 'Gran Cohorte'
+      rate1: 10,
+      rate2: 8,
+      rate3: 6,
+      rate4: 5,
+      tier1_name: 'Esencial',
+      tier2_name: 'Profesional',
+      tier3_name: 'Corporativo',
+      tier4_name: 'Enterprise'
     },
     course: {
       hours: 4,
-      enrollment_days: 45,
+      enrollment_days: 60,
       approval_percent: 80,
       substitution_days: 7
     },
