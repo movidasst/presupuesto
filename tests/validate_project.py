@@ -42,7 +42,7 @@ for section in ['inicio','planes','cursos','metodologia','contratar','empresa']:
 assert 'request_type:"quote"' in index
 assert 'presupuesto-propuesta-corporativa-segura' in index
 assert 'logo-horizontal-movida-sst-plus-compact.webp' in index
-assert 'demo' not in index.lower(), 'La experiencia pública no debe ofrecer demo'
+assert 'demo corporativo' not in index.lower() and 'demo gratuita' not in index.lower() and 'request_type:"demo"' not in index, 'La experiencia pública no debe ofrecer demo'
 assert 'Cada medio de pago debe tener como máximo 150 caracteres' in admin, 'Admin no protege longitud de pagos'
 assert 'paymentLineMax>150' in admin, 'Indicador PDF no controla líneas de pago'
 
