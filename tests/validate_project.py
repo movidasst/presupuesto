@@ -82,3 +82,8 @@ assert len({x['code'] for x in items}) == 76
 assert len({x['familyCode'] for x in items}) == 7
 assert all(x['ref'] and x['id'] is None for x in items)
 assert 'familyFilter' in index and 'PAGE_SIZE=12' in index
+
+assert all(x['objective'] and x['content'] and x['audience'] for x in items)
+for page in ['planes','cursos','metodologia','rutas','contratar','empresa']:
+    assert (ROOT / page / 'index.html').exists()
+assert (ROOT / 'robots.txt').exists() and (ROOT / 'sitemap.xml').exists()

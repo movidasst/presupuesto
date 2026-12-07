@@ -40,3 +40,6 @@ Toda nuestra formación se imparte exclusivamente online, en modalidad asincrón
 
 ## Catálogo maestro
 76 temáticas en siete familias, fundamentación orientativa LOPCYMAT/NT-04-2023 y selección según IPERC/DNF. El catálogo local permanece disponible aunque Moodle no responda. Solo se asocia un ID Moodle cuando existe coincidencia exacta normalizada de título; otros cursos de Moodle se muestran aparte. Toda temática queda sujeta a adecuación en máximo 15 días. No representa disponibilidad inmediata ni acreditación de competencias prácticas.
+
+## Evolución comercial 2027
+Vistas independientes con URLs rastreables y compatibilidad con enlaces hash anteriores. Catálogo de 76 fichas orientativas, rutas trimestrales, asistente DNF por peligros, comparación de precios, estimador mixto con coordinación manual, consentimiento estadístico del ecosistema y aviso de privacidad. El precio mixto se estima por curso y no se envía al generador de PDF uniforme.
