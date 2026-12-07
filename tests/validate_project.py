@@ -39,6 +39,12 @@ assert abs((price(100)-price(99))-r4) < 1e-9
 
 for section in ['inicio','planes','cursos','metodologia','contratar','empresa']:
     assert f'id="{section}"' in index, f'Falta sección: {section}'
+for page in ['inicio','planes','cursos','metodologia','contratar','empresa']:
+    assert f'data-page="{page}"' in index
+assert '[data-page][hidden]{display:none!important}' in index
+assert 'panel.hidden=panel.dataset.page!==page' in index
+assert 'history.pushState' in index and 'event.preventDefault();navigate(route)' in index
+assert 'location.hash="contratar"' not in index
 assert 'request_type:"quote"' in index
 assert 'presupuesto-propuesta-corporativa-segura' in index
 assert 'logo-horizontal-movida-sst-plus-compact.webp' in index
