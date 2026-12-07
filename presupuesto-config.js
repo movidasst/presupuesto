@@ -84,7 +84,7 @@ window.__PRESUPUESTO_INITIAL_HASH__ = window.__PRESUPUESTO_INITIAL_HASH__ || win
       venezuela_billing: 'Si se requiere factura fiscal local, el monto final podrá estar sujeto a los cargos fiscales, tributarios y administrativos que correspondan según el tipo de operación y la normativa vigente.',
       quote_validity_days: 15,
       preliminary_note: 'Este documento es una estimación referencial generada por el cotizador y no constituye una factura, orden de compra ni aceptación contractual. La cotización formal puede variar por impuestos, personalización, alcance, facturación local u otros requerimientos específicos de la empresa.',
-      technical_note: 'La formación asincrónica complementa la gestión de capacitación y no sustituye entrenamientos prácticos, inducciones específicas, demostraciones de competencia ni otras exigencias presenciales que correspondan al riesgo, tarea o normativa aplicable.'
+      technical_note: 'Los planes y precios publicados corresponden a cursos online asincrónicos. Los cursos online sincrónicos (clases en vivo) se realizan previa coordinación con la empresa y requieren una cotización específica. La formación asincrónica complementa la gestión de capacitación y no sustituye entrenamientos prácticos, inducciones específicas, demostraciones de competencia ni otras exigencias presenciales que correspondan al riesgo, tarea o normativa aplicable.'
     }
   };
 

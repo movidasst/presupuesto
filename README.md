@@ -31,3 +31,6 @@ Licencia: GNU Affero General Public License v3.0.
 
 ## Regla de diseño permanente de esta aplicación
 Navegación por pestañas/vistas independientes en escritorio y móvil: solo se muestra la vista seleccionada. No usar una página continua con enlaces que desplacen verticalmente entre módulos. Mantener navegación inferior blanca en móvil, enlaces profundos por hash, historial del navegador y estado del cotizador al cambiar de vista.
+
+## Modalidades de formación
+Los planes y precios publicados corresponden a cursos online asincrónicos. Los cursos online sincrónicos (clases en vivo) se realizan previa coordinación con la empresa y requieren una cotización específica.

@@ -66,3 +66,7 @@ assert not (ROOT / '.github/scripts/connect_presupuesto_config.py').exists(), 'Q
 assert not (ROOT / '.github/workflows/connect-presupuesto-config.yml').exists(), 'Quedó workflow temporal de parcheo'
 
 print('OK: pricing, mobile, pagos, leads e integridad del proyecto validados.')
+
+assert 'cursos online asincrónicos' in index
+assert 'Coordinar curso sincrónico' in index
+assert 'previa coordinación' in index
