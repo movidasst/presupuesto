@@ -1,0 +1,25 @@
+name: Verificación de integraciones empresariales
+on:
+  push:
+    paths:
+      - 'tests/live_integrations.py'
+      - '.github/workflows/live-integrations.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  health:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pypdf==6.1.1
+      - run: python tests/live_integrations.py
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: pdf-estimacion-prueba
+          path: /tmp/empresa-estimacion-verificada.pdf
+          retention-days: 3
