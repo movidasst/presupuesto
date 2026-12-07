@@ -1,0 +1,44 @@
+name: Optimizar previsualización empresarial
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/optimize-preview.yml'
+      - 'assets/file_000000005df4820e86dff329b8c7b978.png'
+permissions:
+  contents: write
+jobs:
+  optimize:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow==11.3.0
+      - name: Optimizar sin alterar diseño
+        run: |
+          python - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          source=Path('assets/file_000000005df4820e86dff329b8c7b978.png')
+          output=Path('assets/og-empresas-2027.jpg')
+          image=Image.open(source).convert('RGB').resize((1200,630),Image.Resampling.LANCZOS)
+          image.save(output,quality=85,optimize=True,progressive=True)
+          assert Image.open(output).size==(1200,630)
+          assert output.stat().st_size<200000
+          print('Imagen optimizada:',output.stat().st_size,'bytes')
+          PY
+      - name: Guardar imagen optimizada
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/og-empresas-2027.jpg
+          if ! git diff --cached --quiet; then
+            git commit -m "Optimizar nueva imagen social subida por David"
+            git pull --rebase origin main
+            git push origin main
+          fi
