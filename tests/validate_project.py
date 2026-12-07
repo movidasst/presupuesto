@@ -73,3 +73,12 @@ assert 'previa coordinación' in index
 
 assert 'máximo de 15 días' in index
 assert 'La Academia no ofrece formación presencial' in index
+
+import json
+master = (ROOT / 'catalogo-tematicas.js').read_text(encoding='utf-8').split('window.MOVIDA_CATALOG=',1)[1].strip().rstrip(';')
+items = json.loads(master)
+assert len(items) == 76
+assert len({x['code'] for x in items}) == 76
+assert len({x['familyCode'] for x in items}) == 7
+assert all(x['ref'] and x['id'] is None for x in items)
+assert 'familyFilter' in index and 'PAGE_SIZE=12' in index

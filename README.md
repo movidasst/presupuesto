@@ -37,3 +37,6 @@ Los planes y precios publicados corresponden a cursos online asincrónicos. Los 
 
 ## Disponibilidad y adecuación
 Toda nuestra formación se imparte exclusivamente online, en modalidad asincrónica o sincrónica previa coordinación. La disponibilidad de los cursos depende de la detección de necesidades de formación (DNF) y de la adecuación de contenidos a los riesgos y necesidades de la empresa. Plazo máximo de preparación: 15 días desde la confirmación del alcance y la recepción de la información necesaria. Los 60 días de acceso se cuentan desde la activación de matrícula. La formación online no sustituye las prácticas y verificaciones de competencia que correspondan a la empresa conforme al riesgo, tarea o normativa aplicable. La Academia no ofrece formación presencial.
+
+## Catálogo maestro
+76 temáticas en siete familias, fundamentación orientativa LOPCYMAT/NT-04-2023 y selección según IPERC/DNF. El catálogo local permanece disponible aunque Moodle no responda. Solo se asocia un ID Moodle cuando existe coincidencia exacta normalizada de título; otros cursos de Moodle se muestran aparte. Toda temática queda sujeta a adecuación en máximo 15 días. No representa disponibilidad inmediata ni acreditación de competencias prácticas.
