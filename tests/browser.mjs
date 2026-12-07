@@ -29,6 +29,13 @@ try {
     await page.locator('#participants').fill('100');
     await page.locator('#courses').fill('1');
     assert.equal(await page.locator('#total').innerText(),'$719.00');
+    await page.locator('details').filter({has:page.locator('#mixedRows')}).locator('summary').click();
+    await page.locator('#mixedRows input').first().fill('Ergonomía');
+    await page.locator('#mixedRows input').nth(1).fill('100');
+    await page.locator('#mixedAdd').click();
+    await page.locator('#mixedRows input').nth(2).fill('LOTO');
+    await page.locator('#mixedRows input').nth(3).fill('25');
+    assert.equal(await page.locator('#mixedTotal').innerText(),'$941.00');
     await page.goto('http://127.0.0.1:8000/#rutas');
     await page.waitForFunction(()=>location.pathname==='/rutas/'&&document.querySelectorAll('#routesGrid article').length===5);
     await page.locator('#routesGrid article button').first().click();
