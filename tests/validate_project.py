@@ -47,7 +47,7 @@ assert 'history.pushState' in index and 'event.preventDefault();navigate(route)'
 assert 'location.hash="contratar"' not in index
 assert 'request_type:"quote"' in index
 assert 'presupuesto-propuesta-corporativa-segura' in index
-assert 'logo-horizontal-movida-sst-plus-compact.webp' in index
+assert '/assets/logo-horizontal-oficial.webp' in index
 assert 'demo corporativo' not in index.lower() and 'demo gratuita' not in index.lower() and 'request_type:"demo"' not in index, 'La experiencia pública no debe ofrecer demo'
 assert 'Cada medio de pago debe tener como máximo 150 caracteres' in admin, 'Admin no protege longitud de pagos'
 assert 'paymentLineMax>150' in admin, 'Indicador PDF no controla líneas de pago'
