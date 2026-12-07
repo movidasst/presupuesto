@@ -70,3 +70,6 @@ print('OK: pricing, mobile, pagos, leads e integridad del proyecto validados.')
 assert 'cursos online asincrónicos' in index
 assert 'Coordinar curso sincrónico' in index
 assert 'previa coordinación' in index
+
+assert 'máximo de 15 días' in index
+assert 'La Academia no ofrece formación presencial' in index

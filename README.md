@@ -34,3 +34,6 @@ Navegación por pestañas/vistas independientes en escritorio y móvil: solo se 
 
 ## Modalidades de formación
 Los planes y precios publicados corresponden a cursos online asincrónicos. Los cursos online sincrónicos (clases en vivo) se realizan previa coordinación con la empresa y requieren una cotización específica.
+
+## Disponibilidad y adecuación
+Toda nuestra formación se imparte exclusivamente online, en modalidad asincrónica o sincrónica previa coordinación. La disponibilidad de los cursos depende de la detección de necesidades de formación (DNF) y de la adecuación de contenidos a los riesgos y necesidades de la empresa. Plazo máximo de preparación: 15 días desde la confirmación del alcance y la recepción de la información necesaria. Los 60 días de acceso se cuentan desde la activación de matrícula. La formación online no sustituye las prácticas y verificaciones de competencia que correspondan a la empresa conforme al riesgo, tarea o normativa aplicable. La Academia no ofrece formación presencial.
