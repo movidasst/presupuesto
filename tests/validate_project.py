@@ -3,7 +3,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 config = (ROOT / 'presupuesto-config.js').read_text(encoding='utf-8')
-index = (ROOT / 'index.html').read_text(encoding='utf-8')
+index = (ROOT / 'index.html').read_text(encoding='utf-8') + (ROOT / 'assets/empresas.js').read_text(encoding='utf-8') + (ROOT / 'assets/empresas.css').read_text(encoding='utf-8')
 admin = (ROOT / 'admin.html').read_text(encoding='utf-8')
 leads = (ROOT / 'presupuesto-leads.js').read_text(encoding='utf-8')
 
@@ -87,3 +87,5 @@ assert all(x['objective'] and x['content'] and x['audience'] for x in items)
 for page in ['planes','cursos','metodologia','rutas','contratar','empresa']:
     assert (ROOT / page / 'index.html').exists()
 assert (ROOT / 'robots.txt').exists() and (ROOT / 'sitemap.xml').exists()
+
+assert (ROOT / 'assets/og-empresas.png').exists() and (ROOT / 'assets/dossier-empresas.pdf').exists()
