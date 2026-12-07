@@ -48,7 +48,7 @@ def wrap(x,y,s,width=84,size=11,color=INK):
     return y
 def header(page):
     c.setFillColor(HexColor(BG));c.rect(0,0,W,H,fill=1,stroke=0)
-    c.setFillColor(HexColor('white'));c.rect(0,H-99,W,99,fill=1,stroke=0)
+    c.setFillColor(HexColor('#ffffff'));c.rect(0,H-99,W,99,fill=1,stroke=0)
     ratio=logo.width/logo.height
     ww=min(210,66*ratio);hh=ww/ratio
     c.drawImage(ImageReader(logo),40,H-82,ww,hh,mask='auto')
@@ -61,7 +61,7 @@ header(1)
 title(705,'Formación empresarial basada en riesgos')
 y=wrap(40,680,'Capacitación online en Seguridad y Salud en el Trabajo, alineada con las necesidades de cada empresa, la IPERC y los requisitos legales aplicables.',81,11)
 for i,(v,label) in enumerate([('76','temáticas'),('15 días','preparación máxima'),('60 días','acceso asincrónico')]):
-    x=40+i*174;c.setFillColor(HexColor('white'));c.roundRect(x,574,163,66,10,fill=1,stroke=0);txt(x+12,608,v,21,True,TEAL);txt(x+12,587,label,10,False,MUTED)
+    x=40+i*174;c.setFillColor(HexColor('#ffffff'));c.roundRect(x,574,163,66,10,fill=1,stroke=0);txt(x+12,608,v,21,True,TEAL);txt(x+12,587,label,10,False,MUTED)
 title(540,'Qué incluye nuestra formación')
 y=515
 for line in ['Aprendizaje activo: contenidos, casos, actividades y recursos.','Evaluaciones aprobatorias y certificados para quienes aprueben.','Seguimiento del avance y resultados en un tablero empresarial.','Adecuación de contenidos según DNF, IPERC y competencias.','Oferta exclusivamente online; clases en vivo previa coordinación.']:
